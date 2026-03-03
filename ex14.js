@@ -2,7 +2,7 @@
 let compra= 95
 let descontos = compras*0.95
 if (compras>=100){
-  console.log[o valor do desconto é $ {descontos}
+  console.log(`o valor do desconto é ${descontos}`)
 }else{
-  console.log(não tem desconto)
+  console.log("não tem desconto")
 }
